@@ -27,7 +27,7 @@ This application acts like an automatic **Space Customs Security Scanner**:
 
 ## Prerequisites
 
-- **Java 17+**
+- **Java 11+**
 - **Maven**
 - **IntelliJ IDEA**
 
